@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+.buildenv/
+venv/
+env/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Reports generated at repo root
+/*.html
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Serialized models at repo root
+/*.pkl
+/*.joblib
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+
+# PEP 582
+__pypackages__/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
